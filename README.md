@@ -5,7 +5,7 @@ documentation files **before publishing**. Find missing pages and missing HTML
 anchors even when nothing in your own documentation links to those exports.
 
 Python 3.11+, no runtime dependencies, no network access, no execution of `conf.py`.
-[中文说明](README.zh-CN.md) · [MIT](LICENSE)
+[中文说明](README.zh-CN.md) · [MITNC-1.0](LICENSE)
 
 ## Install and use
 
